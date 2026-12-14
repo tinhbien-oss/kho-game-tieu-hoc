@@ -1,0 +1,6 @@
+{
+  "name": "Kho Game Học Tập Tiểu Học",
+  "description": "Nền tảng thư viện trò chơi giáo dục HTML5 dành cho giáo viên và học sinh tiểu học. Tải lên, quản lý và trải nghiệm các mini-game trực tuyến tương tác cao.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
